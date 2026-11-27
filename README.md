@@ -1,5 +1,9 @@
 # Raw Material Price Forecasting
 
+Professional Context
+
+This project was originally developed as part of my professional work as a Data Architect / Data Engineer at Wego Systembaustoffe GmbH, addressing a real-world industrial use case in procurement and product price forecasting.
+
 Forecasting monthly product prices using:
 - Historical product prices (Preisspiegel)
 - Exogenous raw material prices
